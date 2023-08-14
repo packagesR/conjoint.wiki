@@ -13,7 +13,7 @@ In addition, the package offers functions generating full and fractional (includ
 
 The conjoint package source code is published based on GNU GPL licence rules. Binary versions are available for Windows, Macintosh systems and Unix systems (including Linux as the natural environment for GNU R project).
 
-<img src="https://github.com/conjointR/manual/blob/main/conjoint_rstudio_stats.jpg" alt="Fig. 1. The chart of monthly number of conjoint R package downloads by users of RStudio program" width="550" height="440" align="right">
+<img src="https://github.com/packagesR/conjoint/blob/main/manual/conjoint_rstudio_stats.jpg" alt="Fig. 1. The chart of monthly number of conjoint R package downloads by users of RStudio program" width="550" height="440" align="right">
 
 ### Requirements
 The correct functioning of conjoint package requires installing GNU R basic version and also additional packages (e.g. AlgDesign R package [Wheeler 2015<sup><a href="#ref5">[5]</a></sup>] and others), which starting from 3.3.2 version of GNU R are automatically downloaded and installed including the conjoint package. The package can be downloaded and installed from the website of CRAN R repository (https://CRAN.R-project.org/package=conjoint<sup><a href="#ref1">[1]</a></sup>) and the GitHub website (https://github.com/conjointR/packages). The total number of conjoint package installations (as at August 13, 2023) by the users of RStudio program exceeded 450 000 downloads (statistics does not cover the downloads by users of other R program versions, including primarily the original version of R environment). Fig. 1 shows the monthly number of conjoint R package downloads. The statistics were prepared based on dlstats R package [Yu 2017<sup><a href="#ref6">[6]</a></sup>] and presented using ggplot2 R package [Wickham et al. 2018<sup><a href="#ref7">[7]</a></sup>] (below the respective R code).
@@ -309,9 +309,9 @@ Loading from external files: data on empirical preferences, research design, var
 10         no
 ```
 Data files in comma-separated values (.csv format) to be downloaded: 
-<a href="https://github.com/conjointR/manual/blob/main/ice_preferences.csv">ice_preferences.csv</a>, 
-<a href="https://github.com/conjointR/manual/blob/main/ice_profiles.csv">ice_profiles.csv</a>, 
-<a href="https://github.com/conjointR/manual/blob/main/ice_levels.csv">ice_levels.csv</a>
+<a href="https://github.com/packagesR/conjoint/blob/main/manual/ice_preferences.csv">ice_preferences.csv</a>, 
+<a href="https://github.com/packagesR/conjoint/blob/main/manual/ice_profiles.csv">ice_profiles.csv</a>, 
+<a href="https://github.com/packagesR/conjoint/blob/main/manual/ice_levels.csv">ice_levels.csv</a>
 <br><br>
 Change of data format about preferences from rank ordering (so-called ranking) into score importance assessments (so-called rating):
 ```java
@@ -432,16 +432,16 @@ F-statistic: 2,057 on 6 and 47 DF,  p-value: 0,07656
 
 <table>
 <tr>
-<td><img src="https://github.com/conjointR/manual/blob/main/ice_preferences.svg" width="310" height="276">
-<td><img src="https://github.com/conjointR/manual/blob/main/ice_flavour.svg" width="310" height="276">
-<td><img src="https://github.com/conjointR/manual/blob/main/ice_price.svg" width="310" height="276">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/ice_preferences.svg" width="310" height="276">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/ice_flavour.svg" width="310" height="276">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/ice_price.svg" width="310" height="276">
 <tr>
 <td>Fig. 2. The chart of variables (attributes) importance 
 <td>Fig. 3. The chart of preference levels of flavour variable
 <td>Fig. 4. The chart of preference levels of price variable
 <tr>
-<td><img src="https://github.com/conjointR/manual/blob/main/ice_container.svg" width="310" height="276">
-<td><img src="https://github.com/conjointR/manual/blob/main/ice_topping.svg" width="310" height="276">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/ice_container.svg" width="310" height="276">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/ice_topping.svg" width="310" height="276">
 <tr>
 <td>Fig. 5. The chart of preference levels of container variable 
 <td>Fig. 6. The chart of preference levels of topping variable 
@@ -552,10 +552,10 @@ Loading from external files: data on empirical preferences, research design, var
 5       4    1      2             3
 ```
 Data files in comma-separated values (.csv format) to be downloaded: 
-<a href="https://github.com/conjointR/manual/blob/main/journey_preferences.csv">journey_preferences.csv</a>, 
-<a href="https://github.com/conjointR/manual/blob/main/journey_profiles.csv">journey_profiles.csv</a>, 
-<a href="https://github.com/conjointR/manual/blob/main/journey_levels.csv">journej_levels.csv</a>, 
-<a href="https://github.com/conjointR/manual/blob/main/journey_simulations.csv">journey_simulations.csv</a>
+<a href="https://github.com/packagesR/conjoint/blob/main/manual/journey_preferences.csv">journey_preferences.csv</a>, 
+<a href="https://github.com/packagesR/conjoint/blob/main/manual/journey_profiles.csv">journey_profiles.csv</a>, 
+<a href="https://github.com/packagesR/conjoint/blob/main/manual/journey_levels.csv">journej_levels.csv</a>, 
+<a href="https://github.com/packagesR/conjoint/blob/main/manual/journey_simulations.csv">journey_simulations.csv</a>
 ### Measurement of preferences (at the individual and aggregated level)
 Measurement of part-worths utilities (in the cross-section of respondents):
 ```java
@@ -688,16 +688,16 @@ F-statistic: 7,994 on 8 and 4275 DF,  p-value: 9,444e-11
 
 <table>
 <tr>
-<td><img src="https://github.com/conjointR/manual/blob/main/trip_preferences.svg" width="310" height="276">
-<td><img src="https://github.com/conjointR/manual/blob/main/trip_purpose.svg" width="310" height="276">
-<td><img src="https://github.com/conjointR/manual/blob/main/trip_form.svg" width="310" height="276">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/trip_preferences.svg" width="310" height="276">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/trip_purpose.svg" width="310" height="276">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/trip_form.svg" width="310" height="276">
 <tr>
 <td>Fig. 7. The chart of variables (attributes) importance 
 <td>Fig. 8. The chart of preference levels of purpose variable
 <td>Fig. 9. The chart of preference levels of form variable
 <tr>
-<td><img src="https://github.com/conjointR/manual/blob/main/trip_season.svg" width="310" height="276">
-<td><img src="https://github.com/conjointR/manual/blob/main/trip_accommodation.svg" width="310" height="276">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/trip_season.svg" width="310" height="276">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/trip_accommodation.svg" width="310" height="276">
 <tr>
 <td>Fig. 10. The chart of preference levels of season variable
 <td>Fig. 11. The chart of preference levels of accommodation variable 
@@ -782,8 +782,8 @@ sclu  306   -none- numeric
 
 <table>
 <tr>
-<td><img src="https://github.com/conjointR/manual/blob/main/trip_ce2_3clusters.svg" width="310" height="285">
-<td><img src="https://github.com/conjointR/manual/blob/main/trip_ce3_3clusters.svg" width="293" height="292">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/trip_ce2_3clusters.svg" width="310" height="285">
+<td><img src="https://github.com/packagesR/conjoint/blob/main/manual/trip_ce3_3clusters.svg" width="293" height="292">
 <tr>
 <td>Fig. 9. Division into 3 segments (using plotcluster function of fpc R package [Hennig 2018<sup><a href="#ref13">[13]</a></sup>])
 <td>Fig. 10. Division into 3 segments (using ggplot function of ggplot2 R package [Wickham et al. 2018<sup><a href="#ref7">[7]</a></sup>]) 
@@ -816,4 +816,3 @@ Market share analysis of simulation profiles using maximum utility model, BTL pr
 <a id="ref13"></a><br>[13] Christian Hennig (2018-01-13). "<a href="https://cran.r-project.org/web/packages/fpc">fpc: Flexible Procedures for Clustering</a>". Retrieved 2018-07-07.
 <h2>See also</h2>
 <a href="https://pl.wikipedia.org/wiki/Conjoint_R">Conjoint R manual on Wikipedia.pl (Polish)</a>. Retrieved 2018-07-07.
-
